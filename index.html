@@ -13,7 +13,8 @@
             <a class="brand" href="#inicio">Larovere Consultora</a>
             <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
             <div class="nav-links">
-                <a href="#servicios">Servicios</a><a href="#tablero">Tablero</a><a href="#tasas">Tasas</a>
+                <a href="#servicios">Servicios</a><a href="#tasas">Tasas</a>
+                <a href="#analisis">Análisis</a>
                 <a href="#metodologia">Metodología</a>
                 <a href="#nosotros">Nosotros</a>
                 <a href="#contacto">Contacto</a>
@@ -22,7 +23,7 @@
         </nav>
 
         <div class="hero-content">
-            <p class="eyebrow">Consultora especializada en análisis de propuestas de negocios</p>
+            <p class="eyebrow">Consultora especializada negocios</p>
             <div class="hero-visual">
                 <img
                     src="assets/LOGO_Larovere_Consultora_Principal.png"
@@ -40,55 +41,72 @@
     </header>
 
     <main>
-        <section class="section dashboard-section" id="tablero">
-            <div class="section-heading">
-                <p class="eyebrow">Dashboard</p>
-                <h2>Explorá nuestro tablero de mando</h2>
-                <p>Consultá indicadores y visualizaciones en el informe interactivo de Looker.</p>
-            </div>
-            <div class="dashboard-preview">
-                <iframe
-                    src="https://datastudio.google.com/embed/reporting/ba33a013-ccd1-45d2-8fdb-600f0ee3a336"
-                    title="Vista previa del tablero de mando de Larovere Consultora"
-                    loading="lazy"
-                    allowfullscreen
-                ></iframe>
-                <a
-                    class="dashboard-preview-link"
-                    href="https://datastudio.google.com/reporting/ba33a013-ccd1-45d2-8fdb-600f0ee3a336"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Abrir tablero de mando oficial en Looker"
-                >
-                    <span>Abrir tablero oficial <span aria-hidden="true">↗</span></span>
-                </a>
-            </div>
-        </section>
-
         <section class="section" id="servicios">
             <div class="section-heading">
                 <p class="eyebrow">Servicios</p>
-                <h2>Herramientas para tomar mejores decisiones</h2>
+                <h2>Mejores decisiones</h2>
                 <p>Brindamos apoyo tecnico para que cada área de la empresa pueda trabajar con más eficiencia.</p>
             </div>
 
             <div class="card-grid">
                 <article class="card">
-                    <h3>Reporting</h3>
-                    <p>Presentaciones ejecutivas y research económico-financiero automatizado para la toma de decisiones B2B.</p>
+                    <h3>Gestión de Portfolio</h3>
+                    <p>Compramos y vendemos activos en tu cuenta, operando siempre bajo tu control.</p>
                 </article>
                 <article class="card">
-                    <h3>Tableros de Control internos y externos</h3>
-                    <p>Modelos de análisis, KPIs y diagnóstico de desempeño para mejorar la visibilidad y el control de la operación.</p>
+                    <h3>Asesoría Financiera</h3>
+                    <p>Recomendamos activos concretos según tu perfil de inversor, riesgo y objetivo buscado.</p>
                 </article>
                 <article class="card">
-                    <h3>Carteras financieras</h3>
-                    <p>Optimizacion de carteras financieras utilizando portafolios de Marcowitzs, Tender y medidas de analisis bursatil.</p>
+                    <h3>Informes Sectoriales</h3>
+                    <p>Analizamos la economía y tu sector para gobiernos, cámaras empresariales y demas actores.</p>
                 </article>
-                <article class="card">
-                    <h3>Asesoria en transformacion del Modelo de Negocio</h3>
-                    <p>Asesoramiento especializado para ayudar a las empresas a adaptarse a los cambios del mercado y mejorar su competitividad.</p>
-                </article>
+            </div>
+        </section>
+
+        <section class="section chart-gallery" id="analisis">
+            <div class="section-heading">
+                <p class="eyebrow">Análisis financiero</p>
+                <h2>Datos para invertir con perspectiva</h2>
+                <p>Visualizaciones de bonos, obligaciones negociables y activos para comprender escenarios y relaciones de mercado.</p>
+            </div>
+            <div class="chart-grid">
+                <figure class="chart-card">
+                    <img
+                        src="assets/graficos/Graf_Bonos_Retorno_Total_12M_Escenarios.png"
+                        alt="Retorno total proyectado a 12 meses para bonos soberanos en escenarios optimista, base y pesimista"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <figcaption>Bonos soberanos: retorno proyectado a 12 meses por escenario</figcaption>
+                </figure>
+                <figure class="chart-card">
+                    <img
+                        src="assets/graficos/Graf_Bonos_Retorno-vs-MD.png"
+                        alt="Retorno total proyectado de bonos según Modified Duration y legislación argentina o de Nueva York"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <figcaption>Retorno de bonos según duración y legislación</figcaption>
+                </figure>
+                <figure class="chart-card">
+                    <img
+                        src="assets/graficos/Graf_ONs.png"
+                        alt="Obligaciones negociables según desvío anualizado y retorno esperado, con frontera eficiente de Markowitz"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <figcaption>Obligaciones negociables y frontera eficiente</figcaption>
+                </figure>
+                <figure class="chart-card">
+                    <img
+                        src="assets/graficos/Matriz_Correlaciones_CEDEARs_Acciones.png"
+                        alt="Matriz de correlación de retornos diarios de CEDEARs y acciones"
+                        loading="lazy"
+                        decoding="async"
+                    />
+                    <figcaption>Correlación de retornos diarios de CEDEARs y acciones</figcaption>
+                </figure>
             </div>
         </section>
 

@@ -1,25 +1,31 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
 
 :root {
-    --bg: #f8fafc;
+    --bg: #f1f5f9;
     --surface: #ffffff;
     --text: #0f172a;
     --muted: #475569;
-    --accent: #0284c7;
-    --accent-dark: #0369a1;
-    --border: #e2e8f0;
+    --accent: #4472c4;
+    --accent-dark: #355f9f;
+    --accent-warm: #ed7d31;
+    --border: #cbd5e1;
     --radius: 18px;
     --shadow: 0 12px 35px rgba(15, 23, 42, 0.08);
+}
+
+body.dark .section-alt {
+    background: linear-gradient(180deg, #111827 0%, #0f172a 100%);
 }
 
 body.dark {
     --bg: #0f172a;
     --surface: #111827;
-    --text: #f8fafc;
+    --text: #e2e8f0;
     --muted: #cbd5e1;
-    --accent: #38bdf8;
-    --accent-dark: #60a5fa;
-    --border: #24324a;
+    --accent: #4472c4;
+    --accent-dark: #ed7d31;
+    --accent-warm: #ed7d31;
+    --border: #334155;
     --shadow: 0 12px 35px rgba(0, 0, 0, 0.4);
 }
 
@@ -48,12 +54,13 @@ a {
 
 .hero {
     min-height: 100vh;
-    background: linear-gradient(135deg, #f8fbff 0%, #eef7ff 100%);
+    background: linear-gradient(135deg, #0f172a 0%, #1f2937 100%);
+    color: #e2e8f0;
     padding: 24px 24px 60px;
 }
 
 body.dark .hero {
-    background: linear-gradient(135deg, #111827 0%, #1f2937 100%);
+    background: linear-gradient(135deg, #0f172a 0%, #111827 100%);
 }
 
 .nav {
@@ -73,7 +80,7 @@ body.dark .hero {
 
 body.dark .nav {
     background: rgba(17, 24, 39, 0.9);
-    border-color: rgba(36, 50, 74, 0.95);
+    border-color: rgba(51, 65, 85, 0.95);
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
 }
 
@@ -81,6 +88,7 @@ body.dark .nav {
     font-weight: 700;
     font-size: 1rem;
     letter-spacing: 0.02em;
+    color: var(--text);
 }
 
 .theme-toggle,
@@ -101,7 +109,7 @@ body.dark .nav {
 .theme-toggle:hover,
 .menu-toggle:hover {
     border-color: var(--accent);
-    color: var(--accent);
+    color: var(--accent-warm);
 }
 
 body.dark .theme-toggle,
@@ -113,6 +121,52 @@ body.dark .menu-toggle {
     display: flex;
     gap: 20px;
     color: var(--muted);
+}
+
+.chart-gallery {
+    background: #0f172a;
+    color: #e2e8f0;
+    border: 1px solid #334155;
+    border-radius: var(--radius);
+    padding: 48px;
+}
+
+.chart-gallery .section-heading p:not(.eyebrow) {
+    color: #cbd5e1;
+}
+
+.chart-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.chart-card {
+    min-width: 0;
+    padding: 14px;
+    background: #111827;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+}
+
+.chart-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.chart-card figcaption {
+    padding: 12px 4px 2px;
+    color: #e2e8f0;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+#tasas table.tasas,
+#tasas .simulador {
+    color: #0f172a;
 }
 
 .nav-links a:hover {
@@ -155,7 +209,7 @@ body.dark .menu-toggle {
 .eyebrow {
     display: inline-block;
     margin-bottom: 12px;
-    color: var(--accent);
+    color: var(--accent-warm);
     text-transform: uppercase;
     letter-spacing: 0.16em;
     font-size: 0.8rem;
@@ -170,7 +224,7 @@ body.dark .menu-toggle {
 
 .hero-copy {
     font-size: 1.08rem;
-    color: var(--muted);
+    color: #cbd5e1;
     max-width: 700px;
     margin: 0 auto 30px;
 }
@@ -199,23 +253,23 @@ body.dark .menu-toggle {
 .btn-primary {
     background: var(--accent);
     color: white;
-    box-shadow: 0 10px 22px rgba(2, 132, 199, 0.16);
+    box-shadow: 0 10px 22px rgba(68, 114, 196, 0.24);
 }
 
 .btn-secondary {
-    background: white;
-    color: var(--text);
-    border: 1px solid var(--border);
+    background: #111827;
+    color: #e2e8f0;
+    border: 1px solid #334155;
 }
 
 body.dark .btn-secondary {
-    background: #1e3a8a;
-    color: white;
-    border-color: #3b82f6;
+    background: #1f2937;
+    color: #e2e8f0;
+    border-color: #475569;
 }
 
 body.dark .section-alt .section-heading h2 {
-    color: var(--accent);
+    color: var(--text);
 }
 
 main {
@@ -289,57 +343,6 @@ main {
     color: var(--muted);
 }
 
-.dashboard-preview {
-    position: relative;
-    width: 100%;
-    aspect-ratio: 16 / 9;
-    overflow: hidden;
-    border: 1px solid var(--border);
-    border-radius: var(--radius);
-    background: var(--surface);
-    box-shadow: var(--shadow);
-}
-
-.dashboard-preview iframe {
-    display: block;
-    width: 100%;
-    height: 100%;
-    border: 0;
-    pointer-events: none;
-}
-
-.dashboard-preview-link {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    align-items: flex-end;
-    justify-content: flex-end;
-    padding: 20px;
-    background: linear-gradient(180deg, transparent 55%, rgba(15, 23, 42, 0.72) 100%);
-    color: white;
-    font-weight: 700;
-}
-
-.dashboard-preview-link span {
-    padding: 10px 14px;
-    border: 1px solid rgba(255, 255, 255, 0.45);
-    border-radius: 999px;
-    background: rgba(15, 23, 42, 0.78);
-    backdrop-filter: blur(8px);
-    transition: background 0.2s ease, transform 0.2s ease;
-}
-
-.dashboard-preview-link:hover span,
-.dashboard-preview-link:focus-visible span {
-    background: var(--accent-dark);
-    transform: translateY(-2px);
-}
-
-.dashboard-preview-link:focus-visible {
-    outline: 3px solid var(--accent);
-    outline-offset: -3px;
-}
-
 .steps-grid {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -401,14 +404,15 @@ main {
     border: 1px solid var(--border);
     border-radius: 12px;
     font: inherit;
-    background: #fff;
+    background: var(--surface);
+    color: var(--text);
 }
 
 .contact-form input:focus,
 .contact-form textarea:focus {
     outline: none;
     border-color: var(--accent);
-    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.1);
+    box-shadow: 0 0 0 3px rgba(68, 114, 196, 0.16);
 }
 
 .form-status {
@@ -426,6 +430,7 @@ main {
 @media (max-width: 900px) {
     .card-grid,
     .steps-grid,
+    .chart-grid,
     .contact-grid,
     .about-box {
         grid-template-columns: 1fr 1fr;
@@ -462,13 +467,10 @@ main {
 
     .card-grid,
     .steps-grid,
+    .chart-grid,
     .contact-grid,
     .about-box {
         grid-template-columns: 1fr;
-    }
-
-    .dashboard-preview {
-        aspect-ratio: 4 / 3;
     }
 
     main {
@@ -477,6 +479,10 @@ main {
 
     .section-alt {
         padding: 48px 16px;
+    }
+
+    .chart-gallery {
+        padding: 36px 16px;
     }
 }
 @media (max-width: 700px) {
